@@ -210,7 +210,7 @@ then run:
 systemctl enable wol.service
 systemctl start wol.service
 ```
-> now shutdown proxmox and download from the app store  **Wake On Lan ** and add the mac address of your node using  > ip a
+>  now shutdown proxmox and download from the app store  **Wake On Lan ** and add the mac address of your node using >  ip a
 
 
 

@@ -180,5 +180,37 @@ Proxmox VE authentication server
 3. Save the entry — the extension will now generate a rotating 2FA code.
 
 ---
+### Wake  On Lan
+first search if u have ethtool to view your NIC configuration 
+```bash
+apt install ethtool -y  # first search if u have ethtool
+ip addr  # search your ip and NIC
+ethtool netowrk card  # find network card id
+```
+if wake up on lan tag is different than  **g**:
+```bash
+ethtool -s enp6s0 wol g
+```
+create a service using:
+nano /etc/systemd/system/wol.service:
+```bash
+  [Unit]
+  Description=Enable Wake-on-LAN
+  After=network.target
+
+  [Service]
+  Type=oneshot
+  ExecStart=/usr/sbin/ethtool -s <interface_name> wol g
+  
+  [Install]
+  WantedBy=multi-user.target
+```
+then run:
+```bash
+systemctl enable wol.service
+systemctl start wol.service
+```
+> now shutdown proxmox and download from the app store  **Wake On Lan ** and add the mac address of your node using  > ip a
+
 
 

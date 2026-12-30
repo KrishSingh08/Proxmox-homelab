@@ -10,11 +10,12 @@ Here are the hardware specifications of the node:
 * **Storage:** 512 GB NVMe SSD
 * **OS/Hypervisor:** Proxmox Virtual Environment (PVE)
 ## Proxmox
-* [🛑 Proxmox Setup Guide](./proxmox.md)
+* [ Proxmox Setup Guide](./proxmox.md)
 ##  Running Services & Guides
 
-* [🛑 Pi-hole Setup Guide](./services/Pihole.md)
-* [🛑 Tailscale Setup Guide](./services/Tailscale.md)
-* [🛑 Immich Setup Guide](./services/immich.md)
-* [🛑 NPN Setup Guide](services/Docker/NPN.md)
-* [🛑 Vaultwarden Setup Guide](services/Docker/Vaultwarden.md)
+* [ Pi-hole Setup Guide](./services/Pihole.md)
+* [ Tailscale Setup Guide](./services/Tailscale.md)
+* [ Immich Setup Guide](./services/immich.md)
+* [ NPN Setup Guide](services/Docker/NPN.md)
+* [ Vaultwarden Setup Guide](services/Docker/Vaultwarden.md)
+* * [ Navidrome Setup Guide](services/Docker/Navidrome.md)

@@ -18,4 +18,4 @@ Here are the hardware specifications of the node:
 * [ Immich Setup Guide](./services/immich.md)
 * [ NPN Setup Guide](services/Docker/NPN.md)
 * [ Vaultwarden Setup Guide](services/Docker/Vaultwarden.md)
-* * [ Navidrome Setup Guide](services/Docker/Navidrome.md)
+* [ Navidrome Setup Guide](services/Docker/Navidrome.md)

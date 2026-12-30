@@ -27,6 +27,7 @@ services:
 ```
 ---
 ## install Spotdl
+
 ```bash
 cd "/home/Navidrome/music"
 apk add python3 py3-pip

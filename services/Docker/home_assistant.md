@@ -31,4 +31,4 @@ volumes:
 ```bash
 docker compose up -d
 ```
-Enter using you http//:<0ip address>:8123
+Enter using you http//:<ip address>:8123

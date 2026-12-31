@@ -19,3 +19,4 @@ Here are the hardware specifications of the node:
 * [ NPN Setup Guide](services/Docker/NPN.md)
 * [ Vaultwarden Setup Guide](services/Docker/Vaultwarden.md)
 * [ Navidrome Setup Guide](services/Docker/Navidrome.md)
+*[ Navidrome Setup Guide](services/Docker/home_assistant.md)

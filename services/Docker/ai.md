@@ -1,0 +1,30 @@
+#  AI Setup Notes
+##  How to Install Ollama
+for this installation,I used  a **Linux Container (LXC)** running **Alpine ** inside Proxmox.
+ Run the following commands:
+```bash 
+apk add docker docker  #To install docker 
+rc-service docker start   # Is the systemctl of alpine, used to start docker
+rc-update add docker boot   # this command start docker when booting the lxc
+```
+---
+```bash # run this command to add ollama
+docker run -d -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama #uses only cpu
+docker run -d --device /dev/kfd --device /dev/dri -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama:rocm # ollama will use amd gpu
+docker run -d --device /dev/kfd --device /dev/dri -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama # add vulkan
+docker exec -it ollama ollama run llama3.2 # run the model
+```
+```bash # run this command to add open web ui
+docker run -d \
+  -p 8080:8080 \
+  -v open-webui:/app/backend/data \
+  --name open-webui \
+  --restart always \
+  ghcr.io/open-webui/open-webui:main
+```
+---
+## Access Open web ui
+```
+http://IP_DEL_SERVER:8080
+```
+---

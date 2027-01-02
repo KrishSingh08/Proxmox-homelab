@@ -3,7 +3,7 @@
 for this installation,I used  a **Linux Container (LXC)** running **Alpine ** inside Proxmox.
  Run the following commands:
 ```bash 
-apk add docker docker  #To install docker 
+apk add docker   #To install docker 
 rc-service docker start   # Is the systemctl of alpine, used to start docker
 rc-update add docker boot   # this command start docker when booting the lxc
 ```

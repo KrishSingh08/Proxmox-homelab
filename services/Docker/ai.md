@@ -14,6 +14,10 @@ docker run -d --device /dev/kfd --device /dev/dri -v ollama:/root/.ollama -p 114
 docker run -d --device /dev/kfd --device /dev/dri -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama # add vulkan
 docker exec -it ollama ollama run llama3.2 # run the model
 ```
+# if u want to add other models use 
+```bash
+docker exec -it ollama ollama pull qwen2.5-coder:7b # like qwen2.5
+```
 # run this command to add open web ui
 ```
 bash 

@@ -25,6 +25,17 @@ docker run -d \
 ---
 ## Access Open web ui
 ```
-http://IP_DEL_SERVER:8080
+http://IP_address:8080
 ```
 ---
+## Add Ollama to Open WebUI
+
+1. Open **Admin Panel**.
+2. Go to **Settings → Connections**.
+3. Find **Ollama API**.
+4. Add your Ollama server URL:
+   ```text
+   http://IP_address:11434
+   ```
+5. Click **Save**.
+6. now u can use your personal ollama

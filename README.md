@@ -20,3 +20,4 @@ Here are the hardware specifications of the node:
 * [ Vaultwarden Setup Guide](services/Docker/Vaultwarden.md)
 * [ Navidrome Setup Guide](services/Docker/Navidrome.md)
 * [ Home assistant Setup Guide](services/Docker/home_assistant.md)
+* [ Ai Setup Guide](services/Docker/ai.md)

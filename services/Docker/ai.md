@@ -14,7 +14,9 @@ docker run -d --device /dev/kfd --device /dev/dri -v ollama:/root/.ollama -p 114
 docker run -d --device /dev/kfd --device /dev/dri -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama # add vulkan
 docker exec -it ollama ollama run llama3.2 # run the model
 ```
-```bash # run this command to add open web ui
+# run this command to add open web ui
+```
+bash 
 docker run -d \
   -p 8080:8080 \
   -v open-webui:/app/backend/data \
